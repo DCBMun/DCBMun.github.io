@@ -7,6 +7,13 @@ export const secretariat = [
 		biography: "Entering the final year of her Model United Nations tenure, Alvina could not be more honoured to serve as the Secretary-General at the inaugural iteration of DCBMUN. A rising senior at Dr. Charles Best Secondary School, she first stepped into the fascinating world of Model United Nations driven by her passion for politics and global affairs. Ever since her embarrassing first conference, Alvina has grown to love the absolute ragebait, table-banging, unserious note-passing, and the last-minute preparations of MUN. Currently prioritizing rewatching America’s Sweethearts: Dallas Cowboys Cheerleaders for the 20th time rather than writing her university applications, Alvina wishes all delegates a truly unforgettable and entertaining conference experience!"
 	},
 	{
+		name: 'Elaine Hsu',
+		title: 'Director-General',
+		email: 'outreach.dcbmun@gmail.com',
+		headshot_src: '/team/elaine.jpg',
+		biography: "Entering her 11th year at Dr. Charles Best Secondary School and second year in Model UN, Elaine is eager to serve as the Director-General for the first iteration of DCBMUN. From advocating for the implementation of accessible healthcare as the Shadow Minister for Health, to subsidizing childcare and combating workplace discrimination at UN Women, Elaine has grown to love the fast-paced, pivotal debate environment at Model UN conferences. Elaine hopes that every delegate attending this iteration of DCBMUN will not only grow in their public-speaking skills, but learn something new about themselves and grow in their passion for Model UN. Outside of Model UN conferences, Elaine can be found binge watching TV shows, reading, or consuming more caffeine than she should."
+	},
+	{
 		name: 'Maisie Wylie',
 		title: 'Chief of Staff',
 		email: 'cos.dcbmun@gmail.com',
@@ -32,13 +39,6 @@ export const secretariat = [
 		title: 'Under-Secretary-General of Committees',
 		headshot_src: '/team/jack.jpg',
 		biography: "As a senior at Dr. Charles Best Secondary School, Jack is honoured to serve as the USG of Committees for the first iteration of DCBMUN. With his profound interest in law and real-world conduct, Jack believes that Model United Nations is an exciting and intuitive environment for youth to experience diplomacy, public speaking, and the ability to cooperate with others. The world may change and responsibilities may grow, yet Jack’s passion for MUN will never let go. Jack wishes everyone attending DCBMUN to have a fun and memorable experience, because these experiences will be the ones cherished both in and outside of the conference."
-	},
-	{
-		name: 'Elaine Hsu',
-		title: 'Under-Secretary-General of Outreach',
-		email: 'outreach.dcbmun@gmail.com',
-		headshot_src: '/team/elaine.jpg',
-		biography: "Entering her 11th year at Dr. Charles Best Secondary School and second year in Model UN, Elaine is eager to serve as the Under-Secretary-General of Outreach for the first iteration of DCBMUN. From advocating for the implementation of accessible healthcare as the Shadow Minister for Health, to subsidizing childcare and combating workplace discrimination at UN Women, Elaine has grown to love the fast-paced, pivotal debate environment at Model UN conferences. Elaine hopes that every delegate attending this iteration of DCBMUN will not only grow in their public-speaking skills, but learn something new about themselves and grow in their passion for Model UN. Outside of Model UN conferences, Elaine can be found binge watching TV shows, reading, or consuming more caffeine than she should."
 	},
 	{
 		name: 'Paya Maroufi',
